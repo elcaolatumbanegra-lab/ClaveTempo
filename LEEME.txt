@@ -1,0 +1,8 @@
+CLAVE TEMPO - cómo obtener el .vst3 sin instalar compiladores
+1. Cree una cuenta en github.com y un repositorio nuevo.
+2. Suba TODO el contenido de esta carpeta, incluida la carpeta .github
+3. Abra la pestaña "Actions" y espere la marca verde.
+4. Entre en esa ejecución y descargue "ClaveTempo-VST3".
+5. Copie "Clave Tempo.vst3" a C:\Program Files\Common Files\VST3\
+6. En FL Studio: Options > Manage plugins > Find installed plugins.
+7. Póngalo en una pista del mixer y dele play (o use "Abrir archivo").
